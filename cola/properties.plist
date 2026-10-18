@@ -3,12 +3,13 @@
    {
       description="📣 Unicode regex library";
       domain="github";
+      language="c";
+      dialect="c";
       name="mulle-regex";
       user="mulle-c";
       repo="mulle-regex";
       homepage="https://github.com/mulle-c/mulle-regex";
       license="UNLICENSED";
-      version="0.2.0";
    };
    dependencies =
    (
@@ -18,6 +19,14 @@
          name="mulle-utf";
          repo="mulle-utf";
          url="https://github.com/mulle-c/mulle-utf";
+         user="mulle-c";
+      },
+      {
+         description="🈚 Unicode ctype like library";
+         domain="github";
+         name="mulle-unicode";
+         repo="mulle-unicode";
+         url="https://github.com/mulle-c/mulle-unicode";
          user="mulle-c";
       }
    );
