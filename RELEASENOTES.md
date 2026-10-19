@@ -2,6 +2,22 @@
 
 
 
+* plain ``add_subdirectory()`` consumers again inherit the library's include directory, so installed-style headers like ``<mulle-regex/mulle-regex.h>`` resolve
+* whole-archive force-link propagation now requires CMake 3.30 (3.24-3.29 abort the generate step)
+* README now documents FetchContent-based integration for this library and its dependencies
+
+
+
+
+
+
+
+* Document ``mulle_utf32regex_compile_options(` pattern, options)` and the ``MULLE_UTF32REGEX_EXTENDED`` (0x0001) option, which enables escapes and named character classes such as `[[:alpha:]]` and `[[:space:]]`.
+* Document that ``mulle_utf32regex_range_for_index`` returns an invalid range for non-participating capture groups and out-of-range indices, to be checked via ``mulle_range_is_valid()`.`
+* Note the new mulle-unicode dependency used to resolve named character classes.
+
+
+
 * Document ``mulle_utf32regex_compile_options(` pattern, options)` and the ``MULLE_UTF32REGEX_EXTENDED`` (0x0001) option, which enables escapes and named character classes such as `[[:alpha:]]` and `[[:space:]]`.
 * Document that ``mulle_utf32regex_range_for_index`` returns an invalid range for non-participating capture groups and out-of-range indices, to be checked via ``mulle_range_is_valid()`.`
 * Note the new mulle-unicode dependency used to resolve named character classes.
