@@ -1,22 +1,4 @@
 #
-# mulle-utf nodetype: ${MULLE__UTF_NODETYPE:-tar}
-#
-export MULLE__UTF_NODETYPE="git"
-
-
-#
-# mulle-utf url: ${MULLE__UTF_URL:-https://github.com/mulle-c/mulle-utf/archive/${MULLE_TAG}.tar.gz}
-#
-export MULLE__UTF_URL="https://github.com/mulle-c/mulle-utf.git"
-
-
-#
-# mulle-utf branch: ${MULLE__UTF_BRANCH}
-#
-export MULLE__UTF_BRANCH="prerelease"
-
-
-#
 # mulle-allocator nodetype: ${MULLE__ALLOCATOR_NODETYPE:-tar}
 #
 export MULLE__ALLOCATOR_NODETYPE="git"
@@ -86,5 +68,23 @@ export MULLE__UNICODE_URL="https://github.com/mulle-c/mulle-unicode.git"
 # mulle-unicode branch: ${MULLE__UNICODE_BRANCH}
 #
 export MULLE__UNICODE_BRANCH="prerelease"
+
+
+#
+# mulle-utf nodetype: ${MULLE__UTF_NODETYPE:-tar}
+#
+export MULLE__UTF_NODETYPE="git"
+
+
+#
+# mulle-utf url: ${MULLE__UTF_URL:-https://github.com/mulle-c/mulle-utf/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE__UTF_URL="https://github.com/mulle-c/mulle-utf.git"
+
+
+#
+# mulle-utf branch: ${MULLE__UTF_BRANCH}
+#
+export MULLE__UTF_BRANCH="prerelease"
 
 
