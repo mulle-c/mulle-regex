@@ -1,6 +1,8 @@
 ## 0.2.0
 
-Various small improvements
+
+* Dependency resolution is now a no-op unless `LINK_PHASE` is set, so a parallel multi-phase craft no longer aborts configure with a "library was not found" error for a dependency that does not exist yet
+* Header-only (INTERFACE) libraries now clear `LIBRARY_COMPILE_TARGET` and `LIBRARY_LINK_TARGET,` so callers detect them and skip target personalization instead of failing on an empty target, and no stale target leaks from a previous library
 
 
 ### 0.1.2
